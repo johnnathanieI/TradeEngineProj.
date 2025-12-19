@@ -2,9 +2,9 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace TradeEngineProj.Core.config
+namespace TradeEngineProjServer.Core.Config
 {
-    internal class TradeServerConfig
+    class TradeServerConfig
     {
     }
 }
