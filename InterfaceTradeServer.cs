@@ -6,5 +6,6 @@ namespace TradeEngineProjServer.Core
 {
     public interface InterfaceTradeServer
     {
+        Task Run(CancellationToken cancellationToken);
     }
 }
